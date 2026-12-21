@@ -81,3 +81,7 @@ Valerie Roebuck (2010).
 - The commentary-tales boundary ruling (above).
 - Whether parallel-recension variants are logged per verse in
   §4 (recommendation: per unit, at the verses where they bite).
+
+## 6. The grouping this book lives in — The Khuddaka Nikaya, inside the Sutta Pitaka
+
+The Dhammapada's grouping is nested: a book of the Khuddaka Nikaya (the minor collection), inside the Sutta Pitaka (the discourses basket), inside the Pali Tipitaka. Its parallel recensions (Gandhari, Patna, the Sanskrit Udanavarga) are the same anthology in other canons' groupings. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
