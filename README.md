@@ -32,7 +32,7 @@ generation follows bible4's rule. Fidelity firewall throughout:
 base-text quotations and §3 rewrites keep their disciplined
 form; intensification lives in framing and commentary only.
 
-## Rulings Robert owes (detail in ORIGINS.md §3 and §5)
+## Rulings — DECIDED Dec 20, 2026 (full record in ORIGINS.md §7)
 
-- Translation base — Müller (1881) recommended
-- Commentary-tales boundary — verses are the book, tales in §4/trivia (recommended)
+- Base: **Müller (1881)**
+- Commentary: **verses are the book**; Burlingame's tales in §4/trivia, attributed

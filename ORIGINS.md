@@ -46,7 +46,7 @@ Public-domain English translations:
 Not public domain: Eknath Easwaran (1985), Gil Fronsdal (2005),
 Valerie Roebuck (2010).
 
-**THE RULING ROBERT OWES — translation base.** Recommendation:
+**THE RULING — DECIDED Dec 20, 2026 (record in §7) — translation base.** Recommendation:
 **Müller (1881)** for the verses.
 
 ## 4. How the Dhammapada enters the bible2 → 2.5 → 3 → 4 process
@@ -85,3 +85,22 @@ Valerie Roebuck (2010).
 ## 6. The grouping this book lives in — The Khuddaka Nikaya, inside the Sutta Pitaka
 
 The Dhammapada's grouping is nested: a book of the Khuddaka Nikaya (the minor collection), inside the Sutta Pitaka (the discourses basket), inside the Pali Tipitaka. Its parallel recensions (Gandhari, Patna, the Sanskrit Udanavarga) are the same anthology in other canons' groupings. Full treatment: `docs/GROUPINGS.md` in the bible2 repo, Part II.
+
+## 7. DECISIONS — adopted Dec 20, 2026 (Robert's ruling)
+
+Robert, Dec 20, 2026 (~20:40 EST), superseding his 20:07
+hold on implementation: "please implement at your
+recommendation and discretion." The recommendations of §§3
+and 5 are therefore adopted as recorded below. **Scope
+boundary, unchanged: adopting these parameters does NOT start
+generation.** The production runs remain under Robert's hold
+until he lifts it for this program.
+
+- **Translation base — DECIDED: Müller (1881)** (Sacred Books
+  of the East vol. 10).
+- **Commentary boundary — DECIDED: the verses are the book.**
+  Burlingame's commentary tales (*Buddhist Legends*, 1921)
+  ride in §4 and the trivia layer, attributed — they are the
+  verses' first reception, not the text.
+- Still open (not decided): the granularity of
+  parallel-recension logging (per unit recommended).
